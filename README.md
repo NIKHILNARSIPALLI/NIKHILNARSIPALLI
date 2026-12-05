@@ -32,9 +32,7 @@
 ## 🚀 What I'm Building
 
 <!-- PROJECTS:START -->
-<table>
-  <tr><td width="50%" valign="top"><a href="https://github.com/NIKHILNARSIPALLI/linkedin-desk"><strong>linkedin desk</strong></a><br />A local-first desktop workspace for researching, drafting, and approval-gated publishing of LinkedIn posts.<br /><sub>Python</sub></td><td width="50%"></td></tr>
-</table>
+<p><em>No public project repositories have received a push in the past 30 days. Private or local work may still be in progress.</em></p>
 
 ## ✨ A Few of My Projects
 
@@ -56,6 +54,10 @@
   **Tweets Sentiment Prediction**  
   Sentiment140-based NLP sentiment classifier with a Streamlit interface. Animation is conceptual, not live inference.
 </details>
+
+<table>
+  <tr><td width="50%" valign="top"><a href="https://github.com/NIKHILNARSIPALLI/linkedin-desk"><strong>linkedin desk</strong></a><br />A local-first desktop workspace for researching, drafting, and approval-gated publishing of LinkedIn posts.<br /><sub>Python</sub></td><td width="50%"></td></tr>
+</table>
 
 <p><em>Project placement refreshes daily using each repository’s last public push date (30-day window).</em></p>
 <!-- PROJECTS:END -->
